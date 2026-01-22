@@ -1,0 +1,7 @@
+{
+  "name": "ZapOrder Wholesale",
+  "description": "A responsive internal order organizer for WhatsApp-based wholesale, featuring four distinct user profiles: Client, Sales, Picker, and Admin.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
